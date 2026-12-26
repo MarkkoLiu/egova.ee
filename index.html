@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EGOVA website</title>
+<meta name="claude:search" content="One-page company website for EGOVA, an international e-governance and AI consultancy from Estonia. Visitors read a short introduction, three services and contact details, with the email address shown on a click. Graphite and lime design with large rounded steps. Also a landing page or homepage.">
+<meta name="description" content="EGOVA is an international consultancy from Estonia. We help governments put e-governance into practice, with AI where it helps.">
+<link rel="icon" href="favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon-180.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--surface:light-dark(#f4f5f2,#121416);--raised:light-dark(#fff,#1c1f22);--ink:light-dark(#1b1d1f,#eef0ec);--muted:light-dark(#5b6168,#a4aab0);--line:light-dark(#d8dbd4,#2f3337);--tint:light-dark(#e4e7e0,#2a3020);--brand:light-dark(#23272b,#e6e9e2);--graphite:#23272b;--lime:#c6e33a;--display:"Space Grotesk","Segoe UI",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--surface);color:var(--ink);font:400 18px/1.55 "Source Sans 3","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,76px);line-height:1.03}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1}
+p{margin:0;text-wrap:pretty}
+.nw{white-space:nowrap}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+.band{padding:clamp(48px,6vw,84px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.dark{background:var(--graphite);color:#fff}
+.soft{color:var(--muted)}
+
+header{padding:20px max(5vw,20px)}
+header .in{display:flex;align-items:center;gap:28px}
+header svg{width:132px;height:auto;display:block;margin-right:auto}
+.logo{margin-right:auto}
+nav{display:flex;gap:28px}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+
+.hero{position:relative;overflow:hidden;padding:clamp(40px,6vw,88px) max(5vw,20px) clamp(56px,7vw,104px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hero p{font-size:clamp(19px,1.7vw,23px);line-height:1.45;color:#d5d9d2;margin:24px 0 36px;max-width:33em}
+.btn{display:inline-block;background:#fff;color:#1b1d1f;font-weight:600;text-decoration:none;padding:13px 24px;border-radius:10px}
+.btn:hover{background:#e4e7e0}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:clamp(14px,1.8vw,26px);justify-items:end;margin-right:calc(-1*max(5vw,20px) - max(0px,(90vw - 1240px)/2) - 60px)}
+.steps li{height:clamp(84px,10.5vw,148px);border-radius:999px;background:#3a3f44;display:flex;align-items:center;padding-left:clamp(28px,3.4vw,52px);font:700 clamp(19px,2vw,28px)/1.1 var(--display)}
+.steps li:nth-child(1){width:68%}.steps li:nth-child(2){width:84%;background:var(--lime);color:#1b1d1f}.steps li:nth-child(3){width:100%}
+
+#services dl{margin:clamp(28px,3vw,44px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px)}
+#services dl div{border-top:1px solid var(--line);padding-top:20px}
+dt{font:700 24px/1.2 var(--display);margin-bottom:8px}dd{margin:0;color:var(--muted)}
+.contact{background:var(--lime);color:#1b1d1f}
+.contact dl{margin:clamp(28px,3vw,44px) 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,4vw,56px)}
+.contact dl div{border-top:1px solid #1b1d1f55;padding-top:14px}
+.contact dt{font:600 16px/1.3 "Source Sans 3","Segoe UI",system-ui,sans-serif;margin:0 0 4px}.contact dd{color:inherit;font:700 clamp(21px,2.2vw,28px)/1.25 var(--display)}
+#show-mail{font:600 18px/1 "Source Sans 3","Segoe UI",system-ui,sans-serif;background:#23272b;color:#fff;border:0;border-radius:10px;padding:0 20px;height:46px;margin-top:4px;cursor:pointer}
+#show-mail:hover{background:#3a3f44}#show-mail:focus-visible{outline-color:#23272b;border-radius:10px}
+footer{padding:36px max(5vw,20px);font-size:16px;color:#d5d9d2}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 40px;align-items:center}
+footer svg{width:96px;height:auto;display:block}
+footer span.end{margin-left:auto}
+
+@media(max-width:640px){
+ .hero .in{grid-template-columns:minmax(0,1fr)}
+ .steps li{height:76px}
+ #services dl,.contact dl{grid-template-columns:minmax(0,1fr)}
+ nav{display:none}
+ footer span.end{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="dark"><div class="in">
+ <a class="logo" href="#top" aria-label="EGOVA"><svg role="img" aria-label="EGOVA" xmlns="http://www.w3.org/2000/svg" viewBox="0 -14 3092 728" width="618" height="146"><rect x="0" y="0" width="133" height="700" rx="66.5" fill="#ffffff"/><rect x="0" y="0" width="480" height="133" rx="66.5" fill="#ffffff"/><rect x="212.8" y="283.5" width="253.9" height="133" rx="66.5" fill="#c6e33a"/><rect x="0" y="567" width="480" height="133" rx="66.5" fill="#ffffff"/><path fill="#ffffff" d="M840 714Q768 714 709.5 681.5Q651 649 616.5 586.5Q582 524 582 434V266Q582 131 658.0 58.5Q734 -14 864 -14Q993 -14 1063.5 54.5Q1134 123 1134 240V244H1004V236Q1004 199 988.5 169.0Q973 139 942.0 121.5Q911 104 864 104Q794 104 754.0 147.0Q714 190 714 264V436Q714 509 754.0 553.5Q794 598 866 598Q938 598 971.0 560.0Q1004 522 1004 464V454H838V342H1134V700H1012V633H994Q987 650 971.5 669.0Q956 688 925.0 701.0Q894 714 840 714Z M1542 714Q1410 714 1332.0 641.5Q1254 569 1254 434V266Q1254 131 1332.0 58.5Q1410 -14 1542 -14Q1674 -14 1752.0 58.5Q1830 131 1830 266V434Q1830 569 1752.0 641.5Q1674 714 1542 714ZM1542 596Q1616 596 1657.0 553.0Q1698 510 1698 438V262Q1698 190 1657.0 147.0Q1616 104 1542 104Q1469 104 1427.5 147.0Q1386 190 1386 262V438Q1386 510 1427.5 553.0Q1469 596 1542 596Z M2072 700 1894 0H2030L2178 615H2192L2340 0H2476L2298 700Z M2476 700 2660 0H2890L3074 700H2938L2900 546H2650L2612 700ZM2681 424H2869L2784 83H2766Z"/></svg></a>
+ <nav aria-label="Main">
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</div></header>
+
+<main id="top">
+<section class="hero dark"><div class="in">
+ <div>
+  <h1>Digital change, made practical.</h1>
+  <p>EGOVA is an international consultancy from Estonia. We help governments put <span class="nw">e-governance</span> into practice, with AI where it helps.</p>
+  <a class="btn" href="#contact">Talk to us</a>
+ </div>
+ <ul class="steps">
+  <li>Strategy</li>
+  <li>Digital services</li>
+  <li>AI and skills</li>
+ </ul>
+</div></section>
+
+<section class="band" id="services"><div class="in">
+ <h2>Services</h2>
+ <dl>
+  <div><dt><span class="nw">E-governance</span> consultancy</dt><dd>We advise governments and public bodies on putting <span class="nw">e-governance</span> into practice.</dd></div>
+  <div><dt>AI in public services</dt><dd>We help you find where AI is useful and introduce it safely.</dd></div>
+  <div><dt>Training</dt><dd>Practical workshops on AI and digital government.</dd></div>
+ </dl>
+</div></section>
+
+<section class="band contact" id="contact"><div class="in">
+ <div>
+  <h2>Contact</h2>
+ </div>
+ <dl>
+  <div><dt>Email</dt><dd id="mail" aria-live="polite"><button type="button" id="show-mail">Show email</button><noscript>Turn on JavaScript to see it</noscript></dd></div>
+  <div><dt>Company</dt><dd><span class="nw">e-Governance</span> Advisors Ltd</dd></div>
+ </dl>
+</div></section>
+</main>
+
+<footer class="dark"><div class="in">
+ <svg role="img" aria-label="EGOVA" xmlns="http://www.w3.org/2000/svg" viewBox="0 -14 3092 728" width="618" height="146"><rect x="0" y="0" width="133" height="700" rx="66.5" fill="#ffffff"/><rect x="0" y="0" width="480" height="133" rx="66.5" fill="#ffffff"/><rect x="212.8" y="283.5" width="253.9" height="133" rx="66.5" fill="#c6e33a"/><rect x="0" y="567" width="480" height="133" rx="66.5" fill="#ffffff"/><path fill="#ffffff" d="M840 714Q768 714 709.5 681.5Q651 649 616.5 586.5Q582 524 582 434V266Q582 131 658.0 58.5Q734 -14 864 -14Q993 -14 1063.5 54.5Q1134 123 1134 240V244H1004V236Q1004 199 988.5 169.0Q973 139 942.0 121.5Q911 104 864 104Q794 104 754.0 147.0Q714 190 714 264V436Q714 509 754.0 553.5Q794 598 866 598Q938 598 971.0 560.0Q1004 522 1004 464V454H838V342H1134V700H1012V633H994Q987 650 971.5 669.0Q956 688 925.0 701.0Q894 714 840 714Z M1542 714Q1410 714 1332.0 641.5Q1254 569 1254 434V266Q1254 131 1332.0 58.5Q1410 -14 1542 -14Q1674 -14 1752.0 58.5Q1830 131 1830 266V434Q1830 569 1752.0 641.5Q1674 714 1542 714ZM1542 596Q1616 596 1657.0 553.0Q1698 510 1698 438V262Q1698 190 1657.0 147.0Q1616 104 1542 104Q1469 104 1427.5 147.0Q1386 190 1386 262V438Q1386 510 1427.5 553.0Q1469 596 1542 596Z M2072 700 1894 0H2030L2178 615H2192L2340 0H2476L2298 700Z M2476 700 2660 0H2890L3074 700H2938L2900 546H2650L2612 700ZM2681 424H2869L2784 83H2766Z"/></svg>
+ <span>Registered in Estonia as <span class="nw">e-Governance</span> Advisors OÜ, reg. code 14884936</span>
+ <span class="end">egova.ee</span>
+</div></footer>
+
+<script>
+{
+  // The address is stored as shifted character codes and put together only after a click,
+  // so that spam robots reading the page's code do not find it.
+  const codes = [112, 117, 109, 118, 71, 108, 110, 118, 125, 104, 53, 108, 108];
+  document.getElementById('show-mail').addEventListener('click', () => {
+    const address = String.fromCharCode(...codes.map(c => c - 7));
+    const link = document.createElement('a');
+    link.href = 'mail' + 'to:' + address;
+    link.textContent = address;
+    document.getElementById('mail').replaceChildren(link);
+    link.focus();
+  });
+}
+</script>
+</body>
+</html>
